@@ -9,7 +9,7 @@ description = "Hungarian tracking core for PyReconstruct (ROI table -> TrackIDs)
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
-  "numpy==1.24.1",
+  "numpy>=1.24.1,<2",
   "pandas==2.2.2",
   "scipy==1.14.1"
 ]
